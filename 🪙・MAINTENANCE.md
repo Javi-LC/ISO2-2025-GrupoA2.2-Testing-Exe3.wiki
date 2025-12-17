@@ -92,24 +92,3 @@ mvn -B clean site
 * `scripts/gh-issues-exe1.ps1` — added
 * `docs/Maintenance-Exe1.md` — this report
 * `site-comparison/after.zip` — final site snapshot
-
-## Recommended Next Steps
-
-1. Fix the 47 Checkstyle errors (prioritize Javadoc, `LineLength`, remove trailing spaces, and resolve hidden parameters). Estimated time: short.
-2. Decide JaCoCo/JDK strategy: run CI with JDK 17 (recommended) or update JaCoCo.
-3. Re-enable SpotBugs after toolchain update.
-4. Finalize release: push commits (if not already done), push tag, and create the release on GitHub.
-
-## Publish Release (Commands)
-
-Run from the repo root when you want to publish the release (requires authenticated `gh`):
-
-```powershell
-git add docs scripts site-comparison
-git commit -m "chore(maintenance): add Maintenance-Exe1 docs, scripts and site comparison" || Write-Host "No changes to commit"
-git push origin HEAD
-git tag -a v0.0.1 -m "Release v0.0.1"
-git push origin v0.0.1
-gh release create v0.0.1 --title "v0.0.1" --notes-file docs/Maintenance-Exe1.md --target main
-
-```
