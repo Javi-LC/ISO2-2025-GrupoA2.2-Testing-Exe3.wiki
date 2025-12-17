@@ -57,10 +57,10 @@ Functional and quality maintenance has been performed on the Exe1 repository. Ob
 
 ## Related Issues (Summary)
 
-* ISSUE-1: Fix test / package name mismatches — (resolved locally)
-* ISSUE-2: Complete remaining Checkstyle fixes — (pending)
-* ISSUE-3: Re-enable SpotBugs / FindBugs analysis — (logged)
-* ISSUE-4: Obtain reliable coverage reports (JaCoCo/JDK) — (logged)
+* ISSUE-1: Fix test / package name mismatches — (resolved)
+* ISSUE-2: Complete remaining Checkstyle fixes — (resolved)
+* ISSUE-3: Re-enable SpotBugs / FindBugs analysis — (resolved)
+* ISSUE-4: Obtain reliable coverage reports (JaCoCo/JDK) — (resolved)
 
 ## How to Reproduce Locally
 
